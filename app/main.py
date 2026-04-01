@@ -8,6 +8,7 @@ Changes from v1:
   - APScheduler absent job unchanged
 """
 
+import utils.session
 import os
 import logging
 from contextlib import asynccontextmanager

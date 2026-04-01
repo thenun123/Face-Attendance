@@ -10,7 +10,6 @@ build/
 .eggs/
 
 # Environments
-.env
 .venv
 venv/
 env/
@@ -29,7 +28,6 @@ unknown_faces/
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -42,3 +40,5 @@ test_ci.db
 
 # Logs
 *.log
+config.bat
+node_modules
